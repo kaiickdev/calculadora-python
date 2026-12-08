@@ -9,9 +9,9 @@ print("4 - Divisão")
 
 operacao = input("Digite o número da operação desejada: ")
 
-if operacao not in ("1", "2", "3", "4"):
+while operacao not in ("1", "2", "3", "4"):
      print("Erro! Escolha novamente dentro das opções oferecidas")
-
+     operacao = input("Digite o número da operação Desejada: ")
 if operacao == "1":
   resultado = numero1 + numero2
   print(f"Resultado da soma: {resultado}")
