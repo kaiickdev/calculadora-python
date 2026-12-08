@@ -22,7 +22,7 @@ elif operacao == "3":
   resultado = numero1*numero2
   print(f"Resultado da multiplicação: {resultado}")
 elif operacao == "4":
-  if numero2 == 0:
+  while numero2 == 0:
      print("Erro! não é possível dividir por zero")
      numero2 = float(input("Insira seu segundo número : "))
   resultado = numero1/numero2
