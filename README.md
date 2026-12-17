@@ -15,3 +15,14 @@ Projeto desenvolvido em Python para praticar lógica de programação, estrutura
 - Python 
 - Git e GitHub
 
+## Como Executar
+
+Com o Python 3 instalado, execute os comandos abaixo no terminal:
+
+```bash
+git clone https://github.com/kaiickdev/calculadora-python.git
+cd calculadora-python
+python calculadora.py
+```
+
+*(Caso o comando `python` não funcione no seu sistema, use `python3`.)*
